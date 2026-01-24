@@ -1,5 +1,5 @@
 def is_pangram_text(text):
-    ALPHABETS="abcdefghijklmnopqrst" \
+    ALPHABETS="abcdefghijklmnopqrst" 
     "uvwxyz"
 
     is_pangram = True
